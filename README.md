@@ -3,6 +3,8 @@
 <p align="center"><strong>A Bukhari Lab research project · St. John's University</strong></p>
 <p align="center"><a href="https://arxiv.org/abs/2509.04497"><img src="https://img.shields.io/badge/arXiv-2509.04497-B31B1B?style=for-the-badge" alt="Preprint"></a> <a href="https://dblp.org/rec/conf/flairs/KeshtkarMHB26"><img src="https://img.shields.io/badge/FLAIRS-2026-417F89?style=for-the-badge" alt="Conference publication record"></a> <a href="https://www.youtube.com/watch?v=XBfgeUb-9q0"><img src="https://img.shields.io/badge/Watch-Project_Demo-D9534F?style=for-the-badge" alt="Demo"></a> <a href="https://bukharilab.org/"><img src="https://img.shields.io/badge/Bukhari_Lab-Website-9F192F?style=for-the-badge" alt="Bukhari Lab"></a></p>
 
+[![Hugging Face research showcase](https://img.shields.io/badge/Hugging_Face-Research_Showcase-FFCC4D?style=for-the-badge)](https://huggingface.co/spaces/BukhariLab/BurnoutSignal)
+
 ## A new way to study clinician burnout
 
 BurnoutSignal is a research framework for constructing a **computable, narrative-derived clinician burnout surveillance index** from medical notes and workload-related proxies. It investigates whether longitudinal patterns in ordinary clinical documentation can complement retrospective self-report instruments and metadata-only methods.
